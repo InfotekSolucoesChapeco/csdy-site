@@ -8,7 +8,9 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#141414;color:#f2f2f2;padding-bottom:84px}
-.hero{background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(20,20,20,.92)),url('csdy-capa.webp') center/cover no-repeat;padding:70px 20px 50px;text-align:center}
+.hero{background:#141414;padding:0 0 46px;text-align:center}
+.hero img.capa{width:100%;height:auto;display:block}
+.hero .inner{padding:26px 20px 0}
 .hero h1{font-size:2.6rem;letter-spacing:2px}
 .hero h1 span{color:#d29a4a}
 .hero p.sub{color:#e8c98f;letter-spacing:4px;text-transform:uppercase;margin:6px 0 18px;font-size:.95rem}
@@ -20,7 +22,7 @@ h2 span{color:#d29a4a}
 .lead{text-align:center;color:#bbb;max-width:640px;margin:0 auto 28px;line-height:1.55}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
 .card{background:#1e1e1e;border:1px solid #2c2c2c;border-radius:14px;overflow:hidden}
-.card img{width:100%;height:190px;object-fit:cover;display:block}
+.card img{width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;background:#141414;display:block}
 .card .body{padding:16px}
 .card h3{margin-bottom:6px}
 .card p{color:#bbb;font-size:.93rem;line-height:1.5}
@@ -38,10 +40,11 @@ footer{text-align:center;color:#888;padding:36px 20px 10px;font-size:.92rem;line
 </head>
 <body>
 <header class="hero">
-  <h1>CSDY <span>CONSTRUÇÕES</span></h1>
-  <p class="sub">Chapecó – SC e região</p>
+  <img class="capa" src="csdy-capa.webp" alt="CSDY Construções — Chapecó – SC">
+  <div class="inner">
   <p class="desc">Decks de madeira, pergolados, reformas, pintura e elétrica com acabamento profissional — do projeto à entrega, com orçamento claro e prazo combinado.</p>
   <a class="btn" href="https://wa.me/5554999043392?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20CSDY%20Constru%C3%A7%C3%B5es%20e%20gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">💬 Pedir orçamento no WhatsApp</a>
+  </div>
 </header>
 
 <section>
